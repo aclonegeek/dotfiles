@@ -159,6 +159,7 @@ user_pref("extensions.getAddons.showPane", false);
 user_pref("extensions.htmlaboutaddons.recommendations.enabled", false);
 
 user_pref("browser.compactmode.show", true);
+user_pref("browser.mini-window.enabled", false);
 user_pref("browser.tabs.groups.enabled", false);
 
 /*
